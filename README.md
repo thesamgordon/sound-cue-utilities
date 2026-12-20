@@ -92,6 +92,12 @@ For QLab network cue generation:
 
 The script creates a group cue for each cue column and adds network cues under it.
 
+## Installation
+- Place your generated files into a folder on a USB drive.
+- Import the snippets into the snippets tab of the X32.
+- Create a cue in the cues tab for each snippet for easy traversal.
+
+
 ## Notes
 
 - `applescript/sq-network.applescript` exists, but SQ support is still in progress.
