@@ -1,6 +1,6 @@
 # Sound Cue Utilities
 
-Generate X32 snippet/show files or QLab network cues from an Excel cue tracking spreadsheet.
+Generate X32 snippet/show files or QLab network cues from a Google Sheets / Excel cue tracking spreadsheet.
 
 This project reads a spreadsheet where the first column contains channel numbers and the cue columns are numbered. A marker, usually `X`, means that channel should be unmuted for that cue. The optional DCA marker, usually `/`, can assign selected channels to an ensemble DCA group.
 
